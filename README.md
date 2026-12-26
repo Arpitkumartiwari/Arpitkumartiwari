@@ -11,7 +11,7 @@ Building scalable web applications and exploring AI Engineering, LLMs & Cloud �
 Currently learning Python, DSA, DevOps & System Design 🚀
 🤖 AI Engineering — Building in Public
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20Roadmap-3%20%2F%20100%20projects-a371f7?style=flat-square" alt="AI Roadmap progress" />
+  <img src="https://img.shields.io/badge/AI%20Roadmap-4%20%2F%20100%20projects-a371f7?style=flat-square" alt="AI Roadmap progress" />
 </p>
 <p align="center">
   Working through a <b>100-project AI Engineering roadmap</b> in public.<br/>
