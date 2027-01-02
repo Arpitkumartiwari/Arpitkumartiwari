@@ -73,5 +73,3 @@
 <a href="https://github.com/arpitkumartiwari">GitHub</a> · <a href="https://www.linkedin.com/in/arpit-kumar-tiwari/">LinkedIn</a> · <a href="mailto:arpittiwari.t12@gmail.com">Email</a>
 
 </div>
-
-<p align="center"><sub>arpitkumartiwari · <a href="https://www.gitskins.com/readme-generator?template=community-lunar-lab-3v0x">Lunar Lab</a> template by <a href="https://www.gitskins.com/creators/lunadebugs">@lunadebugs</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=indie-hacker">Indie Hacker</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arpitkumartiwari">GitSkins</a></sub></p>
