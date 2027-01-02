@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<rect x="2" y="2" width="996" height="336" rx="24" fill="url(#g)" stroke="#2f81f7" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="18" y="18" width="964" height="304" rx="18" fill="#0d1117" fill-opacity=".55" stroke="#30363d"/>
+<circle cx="150" cy="150" r="72" fill="#161b22" stroke="url(#b)" stroke-width="3"/>
+<text x="150" y="172" font-size="56" font-weight="700" fill="#f0f6fc" text-anchor="middle">AT</text>
+<text x="260" y="105" font-size="15" letter-spacing="3" fill="#58a6ff">@ARPITKUMARTIWARI</text>
+<text x="258" y="155" font-size="52" font-weight="800" fill="#f0f6fc">Arpit Kumar Tiwari</text>
+<text x="260" y="192" font-size="21" fill="#8b949e">Senior .NET Full Stack Developer · Software Engineer</text>
+<text x="260" y="222" font-size="17" fill="#c9d1d9">Capgemini · Starbucks &amp; Dell Technologies · New Delhi, India</text>
+<rect x="260" y="248" width="42" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="281.0" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">C#</text>
+<rect x="314" y="248" width="132" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="380.0" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">ASP.NET Core</text>
+<rect x="458" y="248" width="69" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="492.5" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">React</text>
+<rect x="539" y="248" width="141" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="609.5" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">Microservices</text>
+<rect x="692" y="248" width="51" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="717.5" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">SQL</text>
+<rect x="755" y="248" width="150" height="34" rx="17" fill="#161b22" stroke="#2f81f7" stroke-opacity=".6"/><text x="830.0" y="270" font-size="15" fill="#c9d1d9" text-anchor="middle">AI Engineering</text>
+</svg>

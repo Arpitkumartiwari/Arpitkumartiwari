@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="348" viewBox="0 0 1000 348" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<rect x="2" y="2" width="996" height="344" rx="24" fill="url(#g)" stroke="#2f81f7" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="18" y="18" width="964" height="312" rx="18" fill="#0d1117" fill-opacity=".55" stroke="#30363d"/>
+<text x="36" y="58" font-size="15" letter-spacing="3" fill="#58a6ff">GITHUB.AT.A.GLANCE</text>
+<text x="36" y="98" font-size="34" font-weight="700" fill="#f0f6fc">GitHub at a glance</text>
+<rect x="36" y="112" width="120" height="3" rx="2" fill="url(#b)"/>
+<rect x="36" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="164" r="4" fill="#58a6ff"/><text x="68" y="170" font-size="19" font-weight="700" fill="#f0f6fc">15 Repositories</text>
+<text x="54" y="198" font-size="15" fill="#8b949e">Public work across .NET, React, Python</text>
+<text x="54" y="218" font-size="15" fill="#8b949e">and the 100 AI Roadmap Projects monorepo</text>
+<rect x="509" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="164" r="4" fill="#58a6ff"/><text x="541" y="170" font-size="19" font-weight="700" fill="#f0f6fc">4 Stars · 49 Contributions</text>
+<text x="527" y="198" font-size="15" fill="#8b949e">Building in public, consistently</text>
+<text x="527" y="218" font-size="15" fill="#8b949e">3 followers · 3 following</text>
+</svg>

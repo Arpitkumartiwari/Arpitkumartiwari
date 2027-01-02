@@ -1,32 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
-<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
 <rect x="2" y="2" width="996" height="512" rx="24" fill="url(#g)" stroke="#2f81f7" stroke-opacity=".55" stroke-width="1.5"/>
 <rect x="18" y="18" width="964" height="480" rx="18" fill="#0d1117" fill-opacity=".55" stroke="#30363d"/>
 <text x="36" y="58" font-size="15" letter-spacing="3" fill="#58a6ff">ABOUT.ME</text>
 <text x="36" y="98" font-size="34" font-weight="700" fill="#f0f6fc">What I&#x27;m exploring</text>
 <rect x="36" y="112" width="120" height="3" rx="2" fill="url(#b)"/>
 <rect x="36" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<circle cx="54" cy="164" r="4" fill="#58a6ff"/>
-<text x="68" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Senior .NET Full Stack Developer</text>
+<circle cx="54" cy="164" r="4" fill="#58a6ff"/><text x="68" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Senior .NET Full Stack Developer</text>
 <text x="54" y="198" font-size="15" fill="#8b949e">Capgemini · Senior Analyst · 4 years</text>
 <text x="54" y="218" font-size="15" fill="#8b949e">Scalable enterprise web applications</text>
 <text x="54" y="238" font-size="15" fill="#8b949e">Global clients across multiple geographies</text>
 <rect x="509" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<circle cx="527" cy="164" r="4" fill="#58a6ff"/>
-<text x="541" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Starbucks &amp; Dell Technologies</text>
+<circle cx="527" cy="164" r="4" fill="#58a6ff"/><text x="541" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Starbucks &amp; Dell Technologies</text>
 <text x="527" y="198" font-size="15" fill="#8b949e">E-commerce + enterprise platforms</text>
 <text x="527" y="218" font-size="15" fill="#8b949e">30% uplift in user engagement</text>
 <text x="527" y="238" font-size="15" fill="#8b949e">98% frictionless order placement</text>
 <rect x="36" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<circle cx="54" cy="332" r="4" fill="#58a6ff"/>
-<text x="68" y="338" font-size="19" font-weight="700" fill="#f0f6fc">AI Engineering — Building in Public</text>
+<circle cx="54" cy="332" r="4" fill="#58a6ff"/><text x="68" y="338" font-size="19" font-weight="700" fill="#f0f6fc">AI Engineering — Building in Public</text>
 <text x="54" y="366" font-size="15" fill="#8b949e">100-project AI roadmap · 4 / 100 done</text>
 <text x="54" y="386" font-size="15" fill="#8b949e">Python → ML → LLMs → RAG → Agents → MLOps</text>
 <text x="54" y="406" font-size="15" fill="#8b949e">Every project built like real work</text>
 <rect x="509" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<circle cx="527" cy="332" r="4" fill="#58a6ff"/>
-<text x="541" y="338" font-size="19" font-weight="700" fill="#f0f6fc">Currently Learning</text>
+<circle cx="527" cy="332" r="4" fill="#58a6ff"/><text x="541" y="338" font-size="19" font-weight="700" fill="#f0f6fc">Currently Learning</text>
 <text x="527" y="366" font-size="15" fill="#8b949e">Python · DSA · DevOps · System Design</text>
 <text x="527" y="386" font-size="15" fill="#8b949e">AI Engineering · LLMs · Cloud</text>
 <text x="527" y="406" font-size="15" fill="#8b949e">New Delhi, India</text>
