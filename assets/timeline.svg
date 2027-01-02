@@ -8,30 +8,30 @@
 <line x1="70" y1="150" x2="70" y2="720" stroke="#2f81f7" stroke-opacity=".5" stroke-width="2"/>
 <circle cx="70" cy="164" r="9" fill="#0d1117" stroke="url(#b)" stroke-width="3"/>
 <rect x="100" y="140" width="864" height="132" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<text x="124" y="168" font-size="14" letter-spacing="2" fill="#58a6ff">JAN 2022 – MAR 2022</text>
-<text x="124" y="196" font-size="20" font-weight="700" fill="#f0f6fc">Internship Trainee — Capgemini</text>
-<text x="124" y="222" font-size="15" fill="#8b949e">Built end-to-end web applications: car rental system</text>
-<text x="124" y="242" font-size="15" fill="#8b949e">and movie management platform</text>
-<text x="124" y="262" font-size="15" fill="#8b949e">ASP.NET MVC · HTML · CSS · JavaScript · responsive design</text>
+<text x="124" y="168" font-size="14" letter-spacing="2" fill="#58a6ff">MAR 2024 – PRESENT</text>
+<text x="124" y="196" font-size="20" font-weight="700" fill="#f0f6fc">Senior Analyst — Capgemini · Client: Starbucks</text>
+<text x="124" y="222" font-size="15" fill="#8b949e">Application Developer 1 · enterprise applications</text>
+<text x="124" y="242" font-size="15" fill="#8b949e">C# · ASP.NET Core · RESTful APIs · Azure Cosmos DB</text>
+<text x="124" y="262" font-size="15" fill="#8b949e">PowerShell automation · stability · maintainability</text>
 <circle cx="70" cy="314" r="9" fill="#0d1117" stroke="url(#b)" stroke-width="3"/>
 <rect x="100" y="290" width="864" height="132" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<text x="124" y="318" font-size="14" letter-spacing="2" fill="#58a6ff">AUG 2022 – MAR 2024</text>
-<text x="124" y="346" font-size="20" font-weight="700" fill="#f0f6fc">Analyst — Capgemini · Client: Dell Technologies</text>
-<text x="124" y="372" font-size="15" fill="#8b949e">One-stop application management platform (ASP.NET + ReactJS)</text>
-<text x="124" y="392" font-size="15" fill="#8b949e">Service health · performance · errors · deployments · configs</text>
-<text x="124" y="412" font-size="15" fill="#8b949e">Feature flags · error analytics · led code reviews · mentored developers</text>
+<text x="124" y="318" font-size="14" letter-spacing="2" fill="#58a6ff">MAR 2024 – PRESENT</text>
+<text x="124" y="346" font-size="20" font-weight="700" fill="#f0f6fc">Senior Analyst — Capgemini · Client: Dell Technologies</text>
+<text x="124" y="372" font-size="15" fill="#8b949e">Software Engineer 2 · global e-commerce platform</text>
+<text x="124" y="392" font-size="15" fill="#8b949e">C# · .NET Core · ReactJS · TypeScript · MongoDB · LitElement</text>
+<text x="124" y="412" font-size="15" fill="#8b949e">30% engagement uplift · 98% frictionless order placement</text>
 <circle cx="70" cy="464" r="9" fill="#0d1117" stroke="url(#b)" stroke-width="3"/>
 <rect x="100" y="440" width="864" height="132" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<text x="124" y="468" font-size="14" letter-spacing="2" fill="#58a6ff">MAR 2024 – PRESENT</text>
-<text x="124" y="496" font-size="20" font-weight="700" fill="#f0f6fc">Senior Analyst — Capgemini · Client: Dell Technologies</text>
-<text x="124" y="522" font-size="15" fill="#8b949e">Software Engineer 2 · global e-commerce platform</text>
-<text x="124" y="542" font-size="15" fill="#8b949e">C# · .NET Core · ReactJS · TypeScript · MongoDB · LitElement</text>
-<text x="124" y="562" font-size="15" fill="#8b949e">30% engagement uplift · 98% frictionless order placement</text>
+<text x="124" y="468" font-size="14" letter-spacing="2" fill="#58a6ff">AUG 2022 – MAR 2024</text>
+<text x="124" y="496" font-size="20" font-weight="700" fill="#f0f6fc">Analyst — Capgemini · Client: Dell Technologies</text>
+<text x="124" y="522" font-size="15" fill="#8b949e">One-stop application management platform (ASP.NET + ReactJS)</text>
+<text x="124" y="542" font-size="15" fill="#8b949e">Service health · performance · errors · deployments · configs</text>
+<text x="124" y="562" font-size="15" fill="#8b949e">Feature flags · error analytics · led code reviews · mentored developers</text>
 <circle cx="70" cy="614" r="9" fill="#0d1117" stroke="url(#b)" stroke-width="3"/>
 <rect x="100" y="590" width="864" height="132" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
-<text x="124" y="618" font-size="14" letter-spacing="2" fill="#58a6ff">MAR 2024 – PRESENT</text>
-<text x="124" y="646" font-size="20" font-weight="700" fill="#f0f6fc">Senior Analyst — Capgemini · Client: Starbucks</text>
-<text x="124" y="672" font-size="15" fill="#8b949e">Application Developer 1 · enterprise applications</text>
-<text x="124" y="692" font-size="15" fill="#8b949e">C# · ASP.NET Core · RESTful APIs · Azure Cosmos DB</text>
-<text x="124" y="712" font-size="15" fill="#8b949e">PowerShell automation · stability · maintainability</text>
+<text x="124" y="618" font-size="14" letter-spacing="2" fill="#58a6ff">JAN 2022 – MAR 2022</text>
+<text x="124" y="646" font-size="20" font-weight="700" fill="#f0f6fc">Internship Trainee — Capgemini</text>
+<text x="124" y="672" font-size="15" fill="#8b949e">Built end-to-end web applications: car rental system</text>
+<text x="124" y="692" font-size="15" fill="#8b949e">and movie management platform</text>
+<text x="124" y="712" font-size="15" fill="#8b949e">ASP.NET MVC · HTML · CSS · JavaScript · responsive design</text>
 </svg>
