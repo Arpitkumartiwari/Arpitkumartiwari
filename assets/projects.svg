@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="684" viewBox="0 0 1000 684" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<rect x="2" y="2" width="996" height="680" rx="24" fill="url(#g)" stroke="#2f81f7" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="18" y="18" width="964" height="648" rx="18" fill="#0d1117" fill-opacity=".55" stroke="#30363d"/>
+<text x="36" y="58" font-size="15" letter-spacing="3" fill="#58a6ff">PROJECTS.LIST</text>
+<text x="36" y="98" font-size="34" font-weight="700" fill="#f0f6fc">Projects in practice</text>
+<rect x="36" y="112" width="120" height="3" rx="2" fill="url(#b)"/>
+<rect x="36" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="164" r="4" fill="#58a6ff"/>
+<text x="68" y="170" font-size="19" font-weight="700" fill="#f0f6fc">100 AI Roadmap Projects</text>
+<text x="54" y="198" font-size="15" fill="#8b949e">100-project AI Engineering roadmap in public</text>
+<text x="54" y="218" font-size="15" fill="#8b949e">✅ Environment Setup · 🔨 Core Python</text>
+<text x="54" y="238" font-size="15" fill="#8b949e">⏳ ML + LLMs + RAG · 4 / 100 complete</text>
+<rect x="509" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="164" r="4" fill="#58a6ff"/>
+<text x="541" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Global E-Commerce Platform</text>
+<text x="527" y="198" font-size="15" fill="#8b949e">Capgemini · Dell Technologies</text>
+<text x="527" y="218" font-size="15" fill="#8b949e">C# · .NET Core · ReactJS · TypeScript · MongoDB</text>
+<text x="527" y="238" font-size="15" fill="#8b949e">Catalogue → fulfilment · Power BI health checks</text>
+<rect x="36" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="332" r="4" fill="#58a6ff"/>
+<text x="68" y="338" font-size="19" font-weight="700" fill="#f0f6fc">Enterprise Applications</text>
+<text x="54" y="366" font-size="15" fill="#8b949e">Capgemini · Starbucks</text>
+<text x="54" y="386" font-size="15" fill="#8b949e">C# · ASP.NET Core · RESTful APIs</text>
+<text x="54" y="406" font-size="15" fill="#8b949e">PowerShell automation · Azure Cosmos DB</text>
+<rect x="509" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="332" r="4" fill="#58a6ff"/>
+<text x="541" y="338" font-size="19" font-weight="700" fill="#f0f6fc">Application Management Platform</text>
+<text x="527" y="366" font-size="15" fill="#8b949e">Capgemini · Dell Technologies</text>
+<text x="527" y="386" font-size="15" fill="#8b949e">ASP.NET · ReactJS dashboards</text>
+<text x="527" y="406" font-size="15" fill="#8b949e">Health · errors · deployments · feature flags</text>
+<rect x="36" y="476" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="500" r="4" fill="#58a6ff"/>
+<text x="68" y="506" font-size="19" font-weight="700" fill="#f0f6fc">ML Parameter Tuning</text>
+<text x="54" y="534" font-size="15" fill="#8b949e">Social Group Optimization · 2020–2021</text>
+<text x="54" y="554" font-size="15" fill="#8b949e">Epileptic seizure prediction</text>
+<text x="54" y="574" font-size="15" fill="#8b949e">SVM · Random Forest · KNN · DWT</text>
+<rect x="509" y="476" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="500" r="4" fill="#58a6ff"/>
+<text x="541" y="506" font-size="19" font-weight="700" fill="#f0f6fc">Car Rental &amp; Movie Platforms</text>
+<text x="527" y="534" font-size="15" fill="#8b949e">Capgemini internship</text>
+<text x="527" y="554" font-size="15" fill="#8b949e">ASP.NET MVC · HTML · CSS · JavaScript</text>
+<text x="527" y="574" font-size="15" fill="#8b949e">Responsive user + admin interfaces</text>
+</svg>

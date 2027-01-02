@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="516" viewBox="0 0 1000 516" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset=".55" stop-color="#0d1117"/><stop offset="1" stop-color="#1a0b2e"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f81f7"/><stop offset=".5" stop-color="#a371f7"/><stop offset="1" stop-color="#39c5cf"/></linearGradient></defs>
+<rect x="2" y="2" width="996" height="512" rx="24" fill="url(#g)" stroke="#2f81f7" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="18" y="18" width="964" height="480" rx="18" fill="#0d1117" fill-opacity=".55" stroke="#30363d"/>
+<text x="36" y="58" font-size="15" letter-spacing="3" fill="#58a6ff">EXPERIENCE.LOG</text>
+<text x="36" y="98" font-size="34" font-weight="700" fill="#f0f6fc">Experience</text>
+<rect x="36" y="112" width="120" height="3" rx="2" fill="url(#b)"/>
+<rect x="36" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="164" r="4" fill="#58a6ff"/>
+<text x="68" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Senior Analyst / Software Engineer</text>
+<text x="54" y="198" font-size="15" fill="#8b949e">Capgemini · Mar 2024 – Present</text>
+<text x="54" y="218" font-size="15" fill="#8b949e">Starbucks — Application Developer 1</text>
+<text x="54" y="238" font-size="15" fill="#8b949e">Dell Technologies — Software Engineer 2</text>
+<rect x="509" y="140" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="164" r="4" fill="#58a6ff"/>
+<text x="541" y="170" font-size="19" font-weight="700" fill="#f0f6fc">Analyst</text>
+<text x="527" y="198" font-size="15" fill="#8b949e">Capgemini · Aug 2022 – Mar 2024</text>
+<text x="527" y="218" font-size="15" fill="#8b949e">Client: Dell Technologies</text>
+<text x="527" y="238" font-size="15" fill="#8b949e">Led code reviews · mentored developers</text>
+<rect x="36" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="54" cy="332" r="4" fill="#58a6ff"/>
+<text x="68" y="338" font-size="19" font-weight="700" fill="#f0f6fc">Internship Trainee</text>
+<text x="54" y="366" font-size="15" fill="#8b949e">Capgemini · Jan 2022 – Mar 2022</text>
+<text x="54" y="386" font-size="15" fill="#8b949e">Car rental &amp; movie management platforms</text>
+<text x="54" y="406" font-size="15" fill="#8b949e">ASP.NET MVC · responsive design</text>
+<rect x="509" y="308" width="455" height="150" rx="14" fill="#161b22" fill-opacity=".85" stroke="#2f81f7" stroke-opacity=".45"/>
+<circle cx="527" cy="332" r="4" fill="#58a6ff"/>
+<text x="541" y="338" font-size="19" font-weight="700" fill="#f0f6fc">B.Tech — Computer Science</text>
+<text x="527" y="366" font-size="15" fill="#8b949e">KIIT, Bhubaneswar · 2018 – 2022</text>
+<text x="527" y="386" font-size="15" fill="#8b949e">GPA 8.58 / 10</text>
+</svg>
