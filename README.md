@@ -7,7 +7,7 @@
 > Senior .NET Full Stack Developer · Software Engineer
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arpitkumartiwari"><img src="https://www.gitskins.com/api/section/hero?username=arpitkumartiwari&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F53435225%3Fu%3D60f5cc83a70c29a228c9b912e4722d0cdbd620c6%26v%3D4" alt="arpitkumartiwari hero visual" /></a>
+  <img src="assets/hero.svg" alt="Arpit Kumar Tiwari" width="100%" />
 </p>
 
 </div>
@@ -21,21 +21,19 @@
 ## Projects in practice
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=arpitkumartiwari&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F53435225%3Fu%3D60f5cc83a70c29a228c9b912e4722d0cdbd620c6%26v%3D4" alt="arpitkumartiwari projects visual" />
-</p>
-
-<p align="center">
   <img src="assets/projects.svg" alt="Projects in practice" width="100%" />
 </p>
 
 ## Languages & tools
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=arpitkumartiwari&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F53435225%3Fu%3D60f5cc83a70c29a228c9b912e4722d0cdbd620c6%26v%3D4" alt="arpitkumartiwari stack visual" />
+  <img src="assets/stack.svg" alt="Languages and tools" width="100%" />
 </p>
 
+## Job experience
+
 <p align="center">
-  <img src="assets/stack.svg" alt="Languages and tools" width="100%" />
+  <img src="assets/timeline.svg" alt="Job experience timeline" width="100%" />
 </p>
 
 ## Experience
@@ -52,24 +50,18 @@
 
 ## GitHub at a glance
 
-<table>
-<tr><td align="center"><b>15</b><br/><sub>repos</sub></td><td align="center"><b>4</b><br/><sub>stars</sub></td><td align="center"><b>49</b><br/><sub>contributions</sub></td></tr>
-</table>
-
-## Contribution calendar
-
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=arpitkumartiwari&theme=github-dark" alt="arpitkumartiwari contribution activity" />
+  <img src="assets/stats.svg" alt="GitHub at a glance" width="100%" />
 </p>
 
-## Find me on GitHub
+## Find me
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=arpitkumartiwari&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F53435225%3Fu%3D60f5cc83a70c29a228c9b912e4722d0cdbd620c6%26v%3D4" alt="arpitkumartiwari social visual" />
+  <img src="assets/contact.svg" alt="Find me" width="100%" />
 </p>
 
 <div align="center">
 
-<a href="https://github.com/arpitkumartiwari">GitHub</a> · <a href="https://www.linkedin.com/in/arpit-kumar-tiwari/">LinkedIn</a> · <a href="mailto:arpittiwari.t12@gmail.com">Email</a>
+<a href="https://github.com/arpitkumartiwari">GitHub</a> · <a href="https://www.linkedin.com/in/arpit-kumar-tiwari/">LinkedIn</a> · <a href="mailto:arpittiwari.t12@gmail.com">Email</a> · <a href="https://github.com/Arpitkumartiwari/100_AI_ROADMAP_PROJECTS">100 AI Roadmap Projects</a>
 
 </div>
